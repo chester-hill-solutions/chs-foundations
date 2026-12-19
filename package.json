@@ -1,0 +1,13 @@
+{
+  "name": "chs-chs-foundations-source",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --cwd packages/encoding build && bun run --cwd packages/telemetry build",
+    "typecheck": "bun run --cwd packages/encoding typecheck && bun run --cwd packages/telemetry typecheck",
+    "test": "bun run --cwd packages/encoding test && bun run --cwd packages/telemetry test",
+    "verify": "bash verify.sh"
+  }
+}

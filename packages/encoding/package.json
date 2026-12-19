@@ -1,0 +1,29 @@
+{
+  "name": "@chester-hill-solutions/encoding",
+  "version": "0.1.0",
+  "description": "Cross-runtime base64/base64url codecs and constant-time string comparison",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src/"
+  },
+  "devDependencies": {
+    "bun-types": "1.4.3",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}
